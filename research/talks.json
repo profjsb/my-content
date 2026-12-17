@@ -3483,5 +3483,25 @@
     "transcript_url": null,
     "summary": "Part history, part science, part roast: the afterglow era of gamma-ray bursts as lived in Caltech's GRB group from 1997, told through thirty years of emails with George Djorgovski: the 970508 redshift, host galaxies and offsets, the GRB–supernova connection, and how George taught a young student to be a spectroscopist.",
     "notes": "GeorgeFest, Sep 10-11, 2026, Cahill Center, Caltech. Agenda PDF (sites.astro.caltech.edu/georgefest/assets/George-Djorgovski-Festschrift-AGENDA.2026.09.09.pdf) lists the talk Thu Sep 10, 4:25-4:40pm, right after Dale Frail's recorded talk. Video on the Caltech YouTube channel (4oQGAXUdNdE, uploaded 2026-09-29, 15.5 min), part of the meeting playlist PLZQVTnFKlYfI. No slides posted. Embedded transcript (2026-10-24) from local faster-whisper distil-large-v3 (YouTube auto-captions hit HTTP 429), cleaned by hand."
+  },
+  {
+    "n": 179,
+    "slug": "agu26-panel-2026",
+    "title": "The State of AI in Science: What Researchers Need to Know in 2027",
+    "event": "Spark Session, AGU26 Annual Meeting",
+    "type": "Panel",
+    "topics": [
+      "industry",
+      "ai-ml"
+    ],
+    "date": "2026-12-08",
+    "location": "San Francisco, CA",
+    "video_url": null,
+    "slides_url": null,
+    "event_url": "https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285810",
+    "audio_url": null,
+    "transcript_url": null,
+    "summary": "Host and moderator of a panel with Fernando Pérez, Natalie Khalil, Karthik Ram, and James Evans on where AI is taking science heading into 2027. The takeaway: AI can accelerate science, but producing more isn't the same as engendering trust and creating valuable knowledge — verification has to keep pace with production, human judgment still decides which questions are worth pursuing, and AI-assisted work risks narrowing inquiry toward well-represented problems.",
+    "notes": "AGU26 program (Session 285810, final number SPARK22A, via the meetingapi JSON) lists it Tue Dec 8 2026, 10:30-11:30 am PST, Room 154 - South, Moscone Center, San Francisco, as a Spark Session with JB (Valency Systems Inc.) as the only listed convener; format per the abstract: short talks, then a fireside chat and audience Q&A. Title is the program's; JB called it 'The State of AI in Science', and his write-up on the Valency blog (blog.valency.io/posts/state-and-future-of-ai-in-science-at-agu26/, 8 Dec 2026, linked from the page body) calls it the panel on the 'State and Future of AI in Science'. JB hosted and moderated; panelists per JB and the write-up: Fernando Pérez, Natalie Khalil, Karthik Ram, James Evans. event_url is the program's own citation URL (agu.confex.com/agu/agu26/meetingapp.cgi/Session/285810 redirects to it). No recording: the program slot is in-person only (Avail_Virtual 0, Avail_CreateRecording 0) with no media files, and none found online 2026-12-16. Topics: ai-ml + industry (a Valency-convened session whose abstract centers on navigating the AI-tool ecosystem: what's worth your time, evaluating tools, staying model-agnostic, protecting work shared with frontier models)."
   }
 ]
