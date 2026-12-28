@@ -17,8 +17,6 @@ has_transcript: true
 
 Talk on the automated, ML-driven software stack of modern time-domain astrophysics at the Simons Institute's inaugural public symposium; reportedly the earliest video on the Simons Institute YouTube channel.
 
-*Verify YouTube ID at build time.*
-
 ## Key Quotes
 
 > "It's easy to think about astronomers as portrait artists, but we like to think of ourselves as celestial cinematographers, because for us time is a very important axis in understanding the physics of what's happening." – Joshua Bloom

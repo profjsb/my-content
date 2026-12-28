@@ -17,8 +17,6 @@ has_transcript: true
 
 Invited talk on Python as the glue of the modern scientific workflow, from robotic-telescope automation and real-time transient-discovery pipelines to machine learning in astronomy.
 
-*Listed on PyVideo; verify YouTube ID at build time.*
-
 ## Key Quotes
 
 > "We are not, in some sense, portrait artists of the sky; we are celestial cinematographers, and time is a very important component of us understanding what's happening out there in this vast and dynamic universe." – Joshua Bloom
